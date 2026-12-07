@@ -1,0 +1,40 @@
+{
+  "createdBy": "Redirector v3.5.3",
+  "createdAt": "2026-12-07T13:39:35.414Z",
+  "redirects": [
+    {
+      "description": "Imginn",
+      "exampleUrl": "https://www.instagram.com/abc",
+      "exampleResult": "https://imginn.com/abc/",
+      "error": null,
+      "includePattern": "^https://www\\.instagram\\.com/(p/|reels?/)?([^?/]+).*$",
+      "excludePattern": "",
+      "patternDesc": "",
+      "redirectUrl": "https://imginn.com/$1$2/",
+      "patternType": "R",
+      "processMatches": "noProcessing",
+      "disabled": false,
+      "grouped": false,
+      "appliesTo": [
+        "main_frame"
+      ]
+    },
+    {
+      "description": "Nitter",
+      "exampleUrl": "https://x.com/abc",
+      "exampleResult": "https://nitter.cf/abc",
+      "error": null,
+      "includePattern": "^https://(?:x|twitter)\\.com/(.*)$",
+      "excludePattern": "",
+      "patternDesc": "",
+      "redirectUrl": "https://nitter.cf/$1",
+      "patternType": "R",
+      "processMatches": "noProcessing",
+      "disabled": false,
+      "grouped": false,
+      "appliesTo": [
+        "main_frame"
+      ]
+    }
+  ]
+}
